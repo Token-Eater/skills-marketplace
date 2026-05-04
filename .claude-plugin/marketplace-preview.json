@@ -43,6 +43,17 @@
         "security_verifier": "https://github.com/bjulius/skill-evaluator",
         "research_gist": "https://gist.github.com/Token-Eater/cfea8ce13c338188226aebeffa21c5f8"
       }
+    },
+    {
+      "name": "heista-decode",
+      "description": "Decode any video ad into its structural formula, psychology, visual playbook, and creative intelligence. Generate hooks, scripts, creator briefs, and moodboard prompts from decoded ads. Connects to Heista MCP server (account + credits required).",
+      "version": "1.0.0",
+      "author": "Heista",
+      "category": "ai-ml",
+      "tags": ["advertising", "creative-strategy", "video-ads", "marketing", "decode", "hooks", "scripts"],
+      "license": "MIT",
+      "repository": "https://github.com/Heista-co/claude-code-skills",
+      "source": "./skills/heista-decode"
     }
   ],
   "metadata": {
