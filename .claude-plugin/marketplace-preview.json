@@ -8,6 +8,17 @@
   },
   "plugins": [
     {
+      "name": "aident-skill",
+      "description": "Use Aident Loadout to connect your AI agents to 1,000+ real-world apps and tools like Gmail, Slack, Linear, Notion, Firecrawl, and Fal, unlock 27,000+ executable actions, and track full audit history so your agents can get real work done reliably.",
+      "version": "0.4.0",
+      "author": "Aident",
+      "category": "productivity",
+      "tags": ["aident", "loadout", "integrations", "mcp", "cli", "vault", "automation"],
+      "license": "MIT",
+      "repository": "https://github.com/Aident-AI/aident-skill",
+      "source": "./skills/aident-skill"
+    },
+    {
       "name": "example-skill",
       "description": "Demonstrates proper skill structure and frontmatter format for marketplace skills",
       "version": "1.0.0",
