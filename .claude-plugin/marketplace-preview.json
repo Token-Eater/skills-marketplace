@@ -43,6 +43,21 @@
         "security_verifier": "https://github.com/bjulius/skill-evaluator",
         "research_gist": "https://gist.github.com/Token-Eater/cfea8ce13c338188226aebeffa21c5f8"
       }
+    },
+    {
+      "name": "software-graph-analysis",
+      "description": "Build and query Ontoly Software Graphs for deterministic codebase understanding before falling back to source search.",
+      "version": "1.0.0",
+      "author": "0xsarwagya",
+      "category": "development",
+      "tags": ["software-graph", "architecture", "dependency-analysis", "impact-analysis", "mcp"],
+      "license": "MIT",
+      "repository": "https://github.com/0xsarwagya/ontoly",
+      "source": "./skills/software-graph-analysis",
+      "metadata": {
+        "status": "preview",
+        "requires": "Ontoly CLI"
+      }
     }
   ],
   "metadata": {

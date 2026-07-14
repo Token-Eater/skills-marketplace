@@ -32,6 +32,7 @@ Git, testing, code quality, and deployment tools.
 | Skill | Description | Version | Status |
 |-------|-------------|---------|--------|
 | `example-visibility-test` | Tests marketplace visibility configurations | 1.0.0 | Preview |
+| `software-graph-analysis` | Build and query Ontoly Software Graphs for deterministic codebase understanding | 1.0.0 | Preview |
 
 ### 📊 Data & Analytics
 
@@ -144,6 +145,38 @@ Tests different visibility configurations for marketplace skills. Used for devel
 **Usage:**
 
 See skill documentation after installation.
+
+---
+
+### software-graph-analysis
+
+**Category:** Development
+**Version:** 1.0.0
+**Status:** Preview
+**Author:** 0xsarwagya
+
+**Description:**
+Build and query Ontoly Software Graphs for deterministic architecture summaries, route tracing, dependency traversal, configuration usage, dead-code evidence, and impact analysis before falling back to source search.
+
+**Installation:**
+
+```bash
+# Available in preview catalog only
+/plugin marketplace add token-eater/skills-marketplace?ref=.claude-plugin/marketplace-preview.json
+/plugin install software-graph-analysis
+```
+
+**Usage:**
+
+Ask questions such as:
+
+```text
+Trace POST /login.
+What breaks if UserRepository changes?
+Where is DATABASE_URL used?
+```
+
+**Dependencies:** Ontoly CLI
 
 **Dependencies:** None
 
